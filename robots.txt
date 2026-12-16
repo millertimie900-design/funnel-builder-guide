@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://millertimie900-design.github.io/funnel-builder-guide/sitemap.xml
