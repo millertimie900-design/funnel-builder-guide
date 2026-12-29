@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Interest Calculator with Monthly Contributions</title>
+<meta name="description" content="See how a starting amount plus monthly contributions could grow with compound interest at a rate you choose. Includes a year-by-year table and worked example.">
+<link rel="canonical" href="https://millertimie900-design.github.io/funnel-builder-guide/tools/compound-interest-calculator.html">
+<meta property="og:title" content="Compound Interest Calculator with Monthly Contributions">
+<meta property="og:description" content="See how a starting amount plus monthly contributions could grow with compound interest at a rate you choose. Includes a year-by-year table and worked example.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/tools.js" defer></script>
+</head>
+<body class="mt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Free Money Tools &amp; Checklists</a><nav aria-label="Main"><a href="index.html#cashflow">Budgeting tools</a><a href="index.html#millertime">Investing basics</a></nav></div></header>
+<main id="main"><div class="wrap">
+<p class="crumb"><a href="index.html">All tools</a> › Compound Interest Calculator</p>
+<span class="tag mt">Calculator · Investing basics &middot; educational</span>
+<h1>Compound Interest Calculator</h1>
+<p class="lead">See how a starting amount and monthly contributions could grow over time at an annual rate you choose.</p>
+<form class="card tool" data-calc="compoundGrowth" novalidate>
+<div class="grid two"><div><label for="start">Starting amount ($)</label><input type="number" id="start" name="start" step="any" inputmode="decimal" value="1000"></div><div><label for="monthly">Monthly contribution ($)</label><input type="number" id="monthly" name="monthly" step="any" inputmode="decimal" value="100"></div><div><label for="rate">Assumed annual rate (%)<span class="hint">A hypothetical rate you choose, not a forecast.</span></label><input type="number" id="rate" name="rate" step="any" inputmode="decimal" value="6"></div><div><label for="years">Years</label><input type="number" id="years" name="years" step="any" inputmode="decimal" value="10"></div></div>
+<div class="row-actions"><button type="submit" class="primary">Calculate</button><button type="button" data-reset>Clear</button></div>
+<div id="results" class="results" role="status" aria-live="polite" hidden></div>
+<noscript><p class="note">This calculator needs JavaScript. The worked example below shows the same math by hand.</p></noscript>
+</form>
+<h2>What compound interest means</h2>
+<p>Compound interest means earning returns on your earlier returns as well as on the money you put in. The SEC's Investor.gov site offers a compound interest calculator that lets you change the starting amount, monthly contribution, time and compounding frequency to see the effect.</p>
+<p>This calculator compounds monthly at a nominal annual rate divided by 12. The starting amount is invested at the beginning. Each month the balance grows by one-twelfth of the annual rate, then the monthly contribution is added at the end of that month. The final contribution earns no interest. The result excludes taxes and fees.</p>
+<h3>Worked example</h3>
+<p>Start $1,000, add $100 a month, 6% a year, 1 year. Monthly rate = 0.06 ÷ 12 = 0.005.</p>
+<ul><li>Month 1: $1,000 × 1.005 + $100 = $1,105.00</li><li>Month 2: $1,105.00 × 1.005 + $100 = $1,210.53</li><li>Continuing this way, after 12 months the balance is <strong>$2,295.23</strong>.</li></ul>
+<p>You put in $1,000 + 12 × $100 = $2,200, so $95.23 came from growth. Month 2 is shown rounded to the nearest cent; the calculator keeps full precision between months.</p>
+<p class="note">Educational only, not investment advice. Hypothetical examples use assumed rates that are not predictions. Investing involves risk, including loss of principal.</p>
+<section class="card cta"><h2>From the same owner</h2><p>Millertime Trading is an automated trading project by the same owner. Its site explains how it works and the risks involved. Millertime's trading is for its owner only; it does not offer accounts or manage money for visitors. Trading involves risk, including loss of principal.</p><p><a class="btn" href="https://millertimie900-design.github.io/millertime-trading/?utm_source=traffic-funnels&amp;utm_medium=referral&amp;utm_campaign=batch1&amp;utm_content=compound-interest-calculator">Visit Millertime Trading</a></p></section>
+<section class="related"><h2>Related tools</h2><ul><li><a href="rule-of-72-calculator.html">Rule of 72 Calculator</a></li><li><a href="investment-fee-drag-calculator.html">Investment Fee Calculator</a></li><li><a href="inflation-purchasing-power-calculator.html">Inflation Calculator</a></li></ul></section>
+<section class="sources"><h2>Sources</h2><ul><li><a href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" rel="noopener">Investor.gov: Compound Interest Calculator</a></li></ul></section>
+<p class="note">Last updated 2026-12-28.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Free tools and checklists from the owner of Cashflow and Millertime Trading. Planning information only, not tax, legal, investment or financial advice.</p>
+</div></footer>
+</body>
+</html>
