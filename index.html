@@ -148,6 +148,15 @@
   .cashflow-grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
   .cashflow-grid .card{background:var(--bg)}
   .cashflow-all{text-align:center;margin:28px 0 0}
+  /* Free tools callout */
+  .tools-box{background:#fff;border:1px solid var(--line);border-top:6px solid var(--accent);border-radius:16px;padding:36px 28px;text-align:center}
+  .tools-box h2{margin-bottom:10px}
+  .tools-box .section-sub{margin-bottom:22px}
+  .tools-cta{margin:0}
+  .tools-cta .btn{white-space:normal;max-width:100%;line-height:1.35}
+  @media (max-width:560px){
+    .tools-box{padding:28px 18px}
+  }
 </style>
 </head>
 <body>
@@ -305,6 +314,16 @@
         </div>
       </div>
       <p class="cashflow-all"><a class="btn" href="https://income-automate-profit-1.deploypad.app/" rel="noopener">Visit Cashflow</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="free-tools" aria-labelledby="free-tools-title">
+  <div class="wrap">
+    <div class="tools-box">
+      <h2 id="free-tools-title">Free money tools</h2>
+      <p class="section-sub">These free calculators and checklists cover budgeting, saving and investing basics.</p>
+      <p class="tools-cta"><a class="btn" href="tools/">Free money tools: budget, savings and investing calculators</a></p>
     </div>
   </div>
 </section>
