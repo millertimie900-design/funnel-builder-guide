@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid-Ask Spread Calculator: Cost of Buying and Selling</title>
+<meta name="description" content="Calculate the bid-ask spread per share, the spread as a percentage, and the round-trip cost of buying at the ask and selling at the bid.">
+<link rel="canonical" href="https://millertimie900-design.github.io/funnel-builder-guide/tools/bid-ask-spread-calculator.html">
+<meta property="og:title" content="Bid-Ask Spread Calculator: Cost of Buying and Selling">
+<meta property="og:description" content="Calculate the bid-ask spread per share, the spread as a percentage, and the round-trip cost of buying at the ask and selling at the bid.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/tools.js" defer></script>
+</head>
+<body class="mt">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Free Money Tools &amp; Checklists</a><nav aria-label="Main"><a href="index.html#cashflow">Budgeting tools</a><a href="index.html#millertime">Investing basics</a></nav></div></header>
+<main id="main"><div class="wrap">
+<p class="crumb"><a href="index.html">All tools</a> › Bid-Ask Spread Calculator</p>
+<span class="tag mt">Calculator · Investing basics &middot; educational</span>
+<h1>Bid-Ask Spread Calculator</h1>
+<p class="lead">The bid is the highest price buyers are offering; the ask is the lowest price sellers are asking. The gap between them is a trading cost.</p>
+<form class="card tool" data-calc="spreadCost" novalidate>
+<div class="grid three"><div><label for="bid">Bid price ($)</label><input type="number" id="bid" name="bid" step="any" inputmode="decimal" value="19.95"></div><div><label for="ask">Ask price ($)</label><input type="number" id="ask" name="ask" step="any" inputmode="decimal" value="20.05"></div><div><label for="shares">Number of shares</label><input type="number" id="shares" name="shares" step="any" inputmode="decimal" value="100"></div></div>
+<div class="row-actions"><button type="submit" class="primary">Calculate</button><button type="button" data-reset>Clear</button></div>
+<div id="results" class="results" role="status" aria-live="polite" hidden></div>
+<noscript><p class="note">This calculator needs JavaScript. The worked example below shows the same math by hand.</p></noscript>
+</form>
+<h2>How the spread costs you</h2>
+<p>If you buy with a market order you typically pay the ask, and if you sell you typically receive the bid. Buying and then selling straight away can lose the spread even if the quoted price has not changed.</p>
+<h3>Worked example</h3>
+<p>Bid $19.95, ask $20.05, 100 shares. Spread = $0.10 per share. Midpoint = $20.00, so the spread is 0.10 ÷ 20.00 = <strong>0.50%</strong>. Round-trip cost = $0.10 × 100 = <strong>$10.00</strong>.</p>
+<h2>When spreads matter most</h2>
+<ul><li>Stocks or funds that trade less often have wider spreads.</li><li>Spreads can widen when markets are volatile or near the open and close.</li><li>Frequent trading repeats the cost on every round trip.</li></ul>
+<p class="note">Educational only, not investment advice. Hypothetical examples use assumed rates that are not predictions. Investing involves risk, including loss of principal.</p>
+<section class="card cta"><h2>From the same owner</h2><p>Millertime Trading is an automated trading project by the same owner. Its site explains how it works and the risks involved. Millertime's trading is for its owner only; it does not offer accounts or manage money for visitors. Trading involves risk, including loss of principal.</p><p><a class="btn" href="https://millertimie900-design.github.io/millertime-trading/?utm_source=traffic-funnels&amp;utm_medium=referral&amp;utm_campaign=batch1&amp;utm_content=bid-ask-spread-calculator">Visit Millertime Trading</a></p></section>
+<section class="related"><h2>Related tools</h2><ul><li><a href="stock-order-types-explained.html">Market, Limit, Stop and Stop-Limit Orders Explained</a></li><li><a href="investment-fee-drag-calculator.html">Investment Fee Calculator</a></li></ul></section>
+
+<p class="note">Last updated 2026-12-28.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Free tools and checklists from the owner of Cashflow and Millertime Trading. Planning information only, not tax, legal, investment or financial advice.</p>
+</div></footer>
+</body>
+</html>

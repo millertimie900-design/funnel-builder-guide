@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sinking Funds Calculator: Monthly Amount for Upcoming Bills</title>
+<meta name="description" content="Plan sinking funds for irregular costs like insurance, car repairs, holidays and annual fees. See how much to set aside each month for each fund.">
+<link rel="canonical" href="https://millertimie900-design.github.io/funnel-builder-guide/tools/sinking-funds-calculator.html">
+<meta property="og:title" content="Sinking Funds Calculator: Monthly Amount for Upcoming Bills">
+<meta property="og:description" content="Plan sinking funds for irregular costs like insurance, car repairs, holidays and annual fees. See how much to set aside each month for each fund.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/tools.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Free Money Tools &amp; Checklists</a><nav aria-label="Main"><a href="index.html#cashflow">Budgeting tools</a><a href="index.html#millertime">Investing basics</a></nav></div></header>
+<main id="main"><div class="wrap">
+<p class="crumb"><a href="index.html">All tools</a> › Sinking Funds Calculator</p>
+<span class="tag cf">Calculator · Budgeting &amp; side-income tools</span>
+<h1>Sinking Funds Calculator</h1>
+<p class="lead">Irregular bills feel like emergencies when they are not planned for. List upcoming costs and see how much to set aside each month for each one.</p>
+<form class="card tool" data-calc="sinkingFunds" novalidate>
+<div class="table-scroll"><table class="entry-table"><thead><tr><th>Fund</th><th>Cost ($)</th><th>Already saved ($)</th><th>Months until due</th></tr></thead><tbody><tr><td data-label="Fund"><input type="text" id="f1-name" aria-label="Fund 1 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f1-cost" aria-label="Fund 1 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f1-saved" aria-label="Fund 1 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f1-months" aria-label="Fund 1 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f2-name" aria-label="Fund 2 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f2-cost" aria-label="Fund 2 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f2-saved" aria-label="Fund 2 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f2-months" aria-label="Fund 2 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f3-name" aria-label="Fund 3 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f3-cost" aria-label="Fund 3 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f3-saved" aria-label="Fund 3 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f3-months" aria-label="Fund 3 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f4-name" aria-label="Fund 4 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f4-cost" aria-label="Fund 4 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f4-saved" aria-label="Fund 4 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f4-months" aria-label="Fund 4 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f5-name" aria-label="Fund 5 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f5-cost" aria-label="Fund 5 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f5-saved" aria-label="Fund 5 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f5-months" aria-label="Fund 5 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f6-name" aria-label="Fund 6 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f6-cost" aria-label="Fund 6 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f6-saved" aria-label="Fund 6 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f6-months" aria-label="Fund 6 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f7-name" aria-label="Fund 7 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f7-cost" aria-label="Fund 7 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f7-saved" aria-label="Fund 7 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f7-months" aria-label="Fund 7 months until due"></td></tr><tr><td data-label="Fund"><input type="text" id="f8-name" aria-label="Fund 8 name" placeholder="e.g. Car insurance"></td><td data-label="Cost ($)"><input type="number" step="any" inputmode="decimal" id="f8-cost" aria-label="Fund 8 cost"></td><td data-label="Already saved ($)"><input type="number" step="any" inputmode="decimal" id="f8-saved" aria-label="Fund 8 already saved"></td><td data-label="Months until due"><input type="number" step="1" inputmode="numeric" id="f8-months" aria-label="Fund 8 months until due"></td></tr></tbody></table></div>
+<div class="row-actions"><button type="submit" class="primary">Calculate</button><button type="button" data-reset>Clear</button></div>
+<div id="results" class="results" role="status" aria-live="polite" hidden></div>
+<noscript><p class="note">This calculator needs JavaScript. The worked example below shows the same math by hand.</p></noscript>
+</form>
+<h2>What a sinking fund is</h2>
+<p>A sinking fund is money you save a little at a time for a cost you know is coming, such as car insurance paid twice a year, holiday gifts, school costs or car maintenance. Unlike an emergency fund, it is meant to be spent on that planned cost.</p>
+<h3>Worked example</h3>
+<div class="table-scroll"><table><thead><tr><th>Fund</th><th>Cost</th><th>Saved</th><th>Months</th><th>Each month</th></tr></thead><tbody>
+<tr><td>Car insurance</td><td>$720</td><td>$120</td><td>6</td><td>$100.00</td></tr>
+<tr><td>Holiday gifts</td><td>$600</td><td>$0</td><td>10</td><td>$60.00</td></tr>
+<tr><td>Car repairs</td><td>$480</td><td>$0</td><td>12</td><td>$40.00</td></tr>
+</tbody></table></div>
+<p>Total to set aside each month = 100 + 60 + 40 = <strong>$200</strong>.</p>
+<h2>Ideas for sinking funds</h2>
+<ul><li>Insurance premiums paid every 6 or 12 months</li><li>Vehicle registration, maintenance and tires</li><li>Holidays, birthdays and gifts</li><li>Annual subscriptions and memberships</li><li>Back-to-school costs</li><li>Home or appliance repairs</li></ul>
+<section class="card cta"><h2>Next step</h2><p>Cashflow has a free step-by-step guide to setting up sinking funds for 2027 and running a no-spend challenge without burning out.</p><p><a class="btn" href="https://income-automate-profit-1.deploypad.app/guides/sinking-funds-no-spend-challenge-2027?utm_source=traffic-funnels&amp;utm_medium=referral&amp;utm_campaign=batch1&amp;utm_content=sinking-funds-calculator">Read Cashflow&#x27;s free 2027 Sinking Funds guide</a></p></section>
+<section class="related"><h2>Related tools</h2><ul><li><a href="emergency-fund-calculator.html">Emergency Fund Calculator</a></li><li><a href="savings-goal-calculator.html">Savings Goal Calculator</a></li></ul></section>
+
+<p class="note">Last updated 2026-12-28.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Free tools and checklists from the owner of Cashflow and Millertime Trading. Planning information only, not tax, legal, investment or financial advice.</p>
+</div></footer>
+</body>
+</html>

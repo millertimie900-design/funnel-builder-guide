@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savings Goal Calculator: How Much to Save Each Month</title>
+<meta name="description" content="Enter a savings goal, what you have saved, and your deadline in months to see how much to save each month, week or paycheck.">
+<link rel="canonical" href="https://millertimie900-design.github.io/funnel-builder-guide/tools/savings-goal-calculator.html">
+<meta property="og:title" content="Savings Goal Calculator: How Much to Save Each Month">
+<meta property="og:description" content="Enter a savings goal, what you have saved, and your deadline in months to see how much to save each month, week or paycheck.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/tools.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Free Money Tools &amp; Checklists</a><nav aria-label="Main"><a href="index.html#cashflow">Budgeting tools</a><a href="index.html#millertime">Investing basics</a></nav></div></header>
+<main id="main"><div class="wrap">
+<p class="crumb"><a href="index.html">All tools</a> › Savings Goal Calculator</p>
+<span class="tag cf">Calculator · Budgeting &amp; side-income tools</span>
+<h1>Savings Goal Calculator</h1>
+<p class="lead">Planning a big purchase, a trip or a move? See how much to set aside each month, week or paycheck to reach your goal by your deadline.</p>
+<form class="card tool" data-calc="savingsGoal" novalidate>
+<div class="grid two"><div><label for="goal">Savings goal ($)</label><input type="number" id="goal" name="goal" step="any" inputmode="decimal"></div><div><label for="saved">Already saved toward it ($)</label><input type="number" id="saved" name="saved" step="any" inputmode="decimal" value="0"></div><div><label for="months">Months until you need it<span class="hint">Whole months.</span></label><input type="number" id="months" name="months" step="any" inputmode="decimal"></div><div><label for="apr">Yearly interest rate on savings (%)<span class="hint">Optional. Leave 0 to ignore interest.</span></label><input type="number" id="apr" name="apr" step="any" inputmode="decimal" value="0"></div></div>
+<div class="row-actions"><button type="submit" class="primary">Calculate</button><button type="button" data-reset>Clear</button></div>
+<div id="results" class="results" role="status" aria-live="polite" hidden></div>
+<noscript><p class="note">This calculator needs JavaScript. The worked example below shows the same math by hand.</p></noscript>
+</form>
+<h2>How it is calculated</h2>
+<p>Without interest, the monthly amount is simply the amount still needed divided by the number of months. If you enter an interest rate, the calculator assumes interest is added monthly and works out the smaller deposit that reaches the goal.</p>
+<h3>Worked example</h3>
+<p>Goal $3,000, already saved $600, 12 months away: still needed = $2,400. Each month = $2,400 ÷ 12 = <strong>$200</strong>. Each week ≈ $200 × 12 ÷ 52 = <strong>$46.15</strong>. Each biweekly paycheck ≈ $200 × 12 ÷ 26 = <strong>$92.31</strong>.</p>
+<h2>Tips for hitting the date</h2>
+<ul><li>Round the monthly amount up a little to leave room for surprises.</li><li>Match transfers to your paydays.</li><li>Check progress monthly and adjust if your deadline moves.</li></ul>
+<section class="card cta"><h2>Next step</h2><p>Cashflow's Savings Goal Tracker spreadsheet follows up to 12 goals at once, with the monthly amount needed for each target date and progress bars.</p><p><a class="btn" href="https://income-automate-profit-1.deploypad.app/templates/savings-goal-tracker?utm_source=traffic-funnels&amp;utm_medium=referral&amp;utm_campaign=batch1&amp;utm_content=savings-goal-calculator">See the Savings Goal Tracker template ($5)</a></p></section>
+<section class="related"><h2>Related tools</h2><ul><li><a href="emergency-fund-calculator.html">Emergency Fund Calculator</a></li><li><a href="sinking-funds-calculator.html">Sinking Funds Calculator</a></li><li><a href="paycheck-frequency-converter.html">Paycheck Frequency Converter</a></li></ul></section>
+
+<p class="note">Last updated 2026-12-28.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Free tools and checklists from the owner of Cashflow and Millertime Trading. Planning information only, not tax, legal, investment or financial advice.</p>
+</div></footer>
+</body>
+</html>
